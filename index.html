@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amber Key</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family:
+          "Segoe UI Historic", "Segoe UI", "Arial Unicode MS", sans-serif;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        padding: 20px;
+        background-image: url("images/bg.jpg");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+      }
+      .top-right-heading {
+        margin: 0;
+        font-size: 2.5em;
+        text-align: center;
+        color: #d5740d;
+      }
+      .header-text {
+        margin: 0;
+        font-size: 1.2em;
+        color: #507d33;
+        font-style: italic;
+        max-width: 500px;
+        line-height: 1.5;
+      }
+      main {
+        flex: 1;
+        margin-top: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .left-column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .info-box {
+        max-width: 450px;
+        padding: 20px;
+        border: 2px solid #c76f11;
+        border-radius: 8px;
+        background-color: rgba(255, 255, 255, 0.4);
+        color: #3e2723;
+        line-height: 1.6;
+        font-size: 1.1em;
+      }
+      .info-box h3 {
+        margin-top: 0;
+        margin-bottom: 10px;
+        color: #9c6122;
+      }
+      .info-box p {
+        margin: 0;
+      }
+      footer {
+        padding: 20px 0;
+        text-align: center;
+      }
+      @media (min-width: 768px) {
+        .top-right-heading {
+          text-align: right;
+          position: absolute;
+          top: 20px;
+          right: 40px;
+        }
+        .header-text {
+          margin-top: 10px;
+          margin-left: 60px;
+        }
+        main {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: flex-start;
+        }
+        footer {
+          text-align: left;
+          margin-left: 100px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="top-right-heading">𐌄𐌌𐌁𐌄𐌓 𐌊𐌄𐌙</h1>
+    <header>
+      <p class="header-text">Травничество — древнее искусство трав и магии.</p>
+    </header>
+    <main>
+      <div class="left-column">
+        <div class="info-box">
+          <h3>Рецепт дня</h3>
+          <p>
+            Раздел в разработке. Скоро здесь появятся рецепты целебных сборов.
+          </p>
+        </div>
+        <div class="info-box">
+          <h3>Растение недели</h3>
+          <p>
+            Раздел в разработке. Здесь будет подробное описание целебных свойств
+            трав.
+          </p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <p>
+          Ember Key — это справочник по травничеству. Как гласила легенда, ⟪Не
+          стремись сиять как огранённый изумруд, станешь в душе прозрачным. Будь
+          как неприметный янтарь, что кажется крашенным в рыжий неопрятным
+          кварцем, но в душе своей огромной тёплый и мудрый.⟫. Травничество —
+          древняя работа, что держала людей здоровыми и глубочайще связана с
+          природой была.
+        </p>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2026 Amber Key</p>
+    </footer>
+  </body>
+</html>
